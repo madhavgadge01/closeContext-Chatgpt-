@@ -1,0 +1,57 @@
+.cc-positioned {
+  position: relative !important;
+}
+
+.cc-close-btn {
+  position: absolute !important;
+  top: 12px !important;
+  right: 12px !important;
+  z-index: 2147483647 !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 30px !important;
+  height: 30px !important;
+  padding: 0 !important;
+  border: 1px solid rgba(255, 255, 255, 0.12) !important;
+  border-radius: 999px !important;
+  background: #202124 !important;
+  color: #fff !important;
+  font: 500 21px/1 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif !important;
+  cursor: pointer !important;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.22) !important;
+  transition: transform 0.16s ease, background 0.16s ease, box-shadow 0.16s ease !important;
+}
+
+.cc-close-btn:hover {
+  transform: scale(1.07) !important;
+  background: #3a3b3d !important;
+  box-shadow: 0 5px 16px rgba(0, 0, 0, 0.28) !important;
+}
+
+.cc-close-btn:active {
+  transform: scale(0.94) !important;
+}
+
+.cc-close-btn:focus-visible {
+  outline: 3px solid #8ab4f8 !important;
+  outline-offset: 3px !important;
+}
+
+.cc-dismissed {
+  display: none !important;
+}
+
+button.cc-arrow-hidden {
+  display: none !important;
+}
+
+button.cc-arrow-right {
+  position: fixed !important;
+  right: 18px !important;
+  left: auto !important;
+  bottom: 104px !important;
+  top: auto !important;
+  z-index: 9999 !important;
+  margin: 0 !important;
+}

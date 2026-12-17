@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "closeContext",
+  "version": "1.0.0",
+  "description": "Dismiss the ChatGPT context-full popup and move or hide the scroll-to-bottom arrow.",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "https://chatgpt.com/*"
+  ],
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_title": "closeContext"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://chatgpt.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "css": [
+        "styles.css"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}
